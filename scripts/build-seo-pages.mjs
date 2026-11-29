@@ -95,8 +95,12 @@ const cta = (line = 'Think you can get closer? Seven new number questions every 
   `  <div class="cta"><p>${line}</p><a class="btn" href="./">Play DIAL IN now</a></div>\n`;
 const qItem = (q, open = false) => `    <li><p class="q">${esc(q.question)}</p><span class="cat">${esc(q.category)}</span>
       <details${open ? ' open' : ''}><summary>Show the answer</summary><p class="a"><b>${esc(ans(q))}</b>. ${esc(q.explanation)}</p></details></li>`;
-const qaLD = (qs, name) => ({ '@context':'https://schema.org', '@type':'Quiz', name, about:'Number trivia', educationalLevel:'general',
-  hasPart: qs.map(q => ({ '@type':'Question', name:q.question, eduQuestionType:'Flashcard', acceptedAnswer:{ '@type':'Answer', text:`${ans(q)}. ${q.explanation}` } })) });
+// Google "Education Q&A" (flashcard) markup: each Question needs eduQuestionType, text and acceptedAnswer.text
+// (https://developers.google.com/search/docs/appearance/structured-data/education-qa)
+const qaLD = (qs, name) => ({ '@context':'https://schema.org', '@type':'Quiz', name,
+  about:{ '@type':'Thing', name:'Number trivia' }, educationalLevel:'general',
+  educationalAlignment:{ '@type':'AlignmentObject', alignmentType:'educationalSubject', targetName:'General knowledge' },
+  hasPart: qs.map(q => ({ '@type':'Question', eduQuestionType:'Flashcard', text:q.question, acceptedAnswer:{ '@type':'Answer', text:`${ans(q)}. ${q.explanation}` } })) });
 
 // ---- Past puzzles: every finished daily puzzle, newest first
 const answersPath = no => `/dial-in-answers-${no}`;
