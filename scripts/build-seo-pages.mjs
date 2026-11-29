@@ -29,6 +29,8 @@ function page({ path, title, description, h1, lede, body, ld = [] }) {
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${SITE}${path}">
 <link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="icons/favicon-96.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="DIAL IN">
 <meta property="og:title" content="${esc(title)}">

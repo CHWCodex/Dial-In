@@ -17,6 +17,8 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="icons/favicon-96.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -24,8 +26,8 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="DIAL IN">
 <link rel="canonical" href="https://playdialin.com/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"DIAL IN","alternateName":["Dial In","Dial In game","DialIn","DIAL IN: The Daily Numbers Game"],"url":"https://playdialin.com/","description":"Seven questions a day. Every answer is a number. Spin the dial and see how close you get.","image":"https://playdialin.com/icons/og-image.png","genre":["Trivia","Puzzle","Quiz"],"gamePlatform":"Web browser","applicationCategory":"Game","operatingSystem":"Any","playMode":["SinglePlayer","MultiPlayer"],"inLanguage":"en-GB","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"publisher":{"@id":"https://playdialin.com/#org"}}</script>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","@id":"https://playdialin.com/#site","name":"DIAL IN","alternateName":["Dial In","Dial In game","DialIn","Dial-In game","Dial In puzzle","Dial In daily","Play Dial In","playdialin"],"url":"https://playdialin.com/","inLanguage":"en-GB","publisher":{"@id":"https://playdialin.com/#org"}},{"@context":"https://schema.org","@type":"Organization","@id":"https://playdialin.com/#org","name":"DIAL IN","alternateName":["Dial In","Dial In game","playdialin"],"url":"https://playdialin.com/","logo":"https://playdialin.com/icons/icon-512.png","email":"hello@playdialin.com"}]</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"DIAL IN","alternateName":["Dial In","Play Dial In","playdialin","DialIn","Dial-In game","Dial In game","Dial In quiz","Dial In trivia","Dial In daily","Dial In puzzle","DIAL IN: The Daily Numbers Game"],"url":"https://playdialin.com/","description":"Seven questions a day. Every answer is a number. Spin the dial and see how close you get.","image":"https://playdialin.com/icons/og-image.png","genre":["Trivia","Puzzle","Quiz"],"gamePlatform":"Web browser","applicationCategory":"Game","operatingSystem":"Any","playMode":["SinglePlayer","MultiPlayer"],"inLanguage":"en-GB","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"publisher":{"@id":"https://playdialin.com/#org"}}</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","@id":"https://playdialin.com/#site","name":"DIAL IN","alternateName":["Dial In","Play Dial In","playdialin","DialIn","Dial-In game","Dial In game","Dial In quiz","Dial In trivia","Dial In daily","Dial In puzzle"],"url":"https://playdialin.com/","inLanguage":"en-GB","publisher":{"@id":"https://playdialin.com/#org"}},{"@context":"https://schema.org","@type":"Organization","@id":"https://playdialin.com/#org","name":"DIAL IN","alternateName":["Dial In","Play Dial In","playdialin","DialIn","Dial-In game","Dial In game","Dial In quiz","Dial In trivia","Dial In daily","Dial In puzzle"],"url":"https://playdialin.com/","logo":"https://playdialin.com/icons/icon-512.png","email":"hello@playdialin.com"}]</script>
 <link rel="preconnect" href="https://jfutntnbxwhstqgrwskj.supabase.co" crossorigin>
 <link rel="preload" href="fonts/rubik-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/bungee-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -146,7 +148,7 @@ main{max-width:560px;margin:0 auto;padding-block:16px calc(28px + env(safe-area-
 main:focus{outline:none}
 .about{max-width:560px;margin:0 auto;padding-block:0 calc(28px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .about p{font-size:var(--fs-small);line-height:1.6;margin:10px 0 0}
-.about h2{margin:0}
+.about h1,.about h2{margin:0}
 .about a{color:var(--link, #4de1ff);font-weight:700}
 h1,h2,h3{margin:0;font-weight:normal}
 .px{background:var(--surface);margin:var(--px);border-radius:var(--r);box-shadow:var(--sh-card)}
@@ -823,7 +825,7 @@ html[data-season="xmas"] .mode.m-fact{box-shadow:var(--sh-card),inset 0 0 0 2px 
 
 <section class="about" id="about" aria-labelledby="about-h" hidden>
   <div class="px card">
-    <h2 id="about-h" class="label">About DIAL IN</h2>
+    <h1 id="about-h" class="label">About DIAL IN, the daily number quiz</h1>
     <p>DIAL IN (or Dial In) is a free daily number trivia game. Every day there are seven new questions, and every answer is a number: a year, a distance, a height, a record. Type your guess, watch the dial swing, and see how close you got. Spot on scores 1,000 points; the further away you are, the fewer you get.</p>
     <p>Finish the daily puzzle to unlock <b>Dial Ball</b>, a pinball bonus round where your best answers earn extra balls. Then keep going in <b>Unlimited</b>, play <b>Fact Check!</b> (seven true-or-false claims a day), battle up to three friends with a room code, or climb the daily and all-time leaderboards.</p>
     <p>A new puzzle starts every day at midnight UK time, drawn from over 1,300 hand-checked questions on history, science, sport, geography, film, music, food and more. It works on any phone or computer, with no app to download.</p>
