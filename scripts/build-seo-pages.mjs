@@ -17,7 +17,10 @@ const puzzle = no => G.dailyIds(dateOf(no)).map(id => G.BY_ID.get(id));
 const crumbs = (name, path) => ({ '@context':'https://schema.org', '@type':'BreadcrumbList', itemListElement:[
   { '@type':'ListItem', position:1, name:'DIAL IN', item: SITE + '/' }, { '@type':'ListItem', position:2, name, item: SITE + path }] });
 
+// Shorten to at most n characters at a word boundary, ending with an ellipsis when cut.
+const clip = (t, n) => t.length <= n ? t : t.slice(0, n - 1).replace(/[\s,:;.\-–]+\S*$/, '') + '…';
 function page({ path, title, description, h1, lede, body, ld = [] }) {
+  description = clip(description, 155);   // Bing flags meta descriptions outside 25-160 characters
   return `<!doctype html>
 <html lang="en-GB">
 <head>
@@ -116,7 +119,7 @@ const latest = past[0];
 writeFileSync('past-puzzles.html', page({
   path:'/past-puzzles',
   title:'Dial In Answers – Yesterday’s DIAL IN Answers and Every Past Puzzle',
-  description:`Dial In answers for every finished DIAL IN daily puzzle${latest ? `, including yesterday’s #${latest}` : ''}: all seven number trivia questions with the right answers and explanations.`,
+  description:`Dial In answers for every finished DIAL IN daily puzzle${latest ? `, including yesterday’s #${latest}` : ''}: every number trivia question, answered and explained.`,
   h1:'Dial In answers: every past puzzle',
   lede:`Missed a day, or want to check an answer? Here’s every finished DIAL IN puzzle with the answers${latest ? `, newest first. <a href="${answersPath(latest).slice(1)}">Yesterday’s answers (#${latest})</a> are at the top` : ''}. Today’s puzzle (#${todayNo}) stays hidden until it ends at midnight UK time, so go and play it first.`,
   body: cta('Today’s seven questions are waiting. Can you dial in?') + pastBody + '\n' + cta()
@@ -129,7 +132,7 @@ for (const no of past) {
   writeFileSync(`dial-in-answers-${no}.html`, page({
     path: answersPath(no),
     title:`Dial In #${no} Answers – ${when} | DIAL IN`,
-    description:`All seven answers to DIAL IN #${no} (${when}), the daily number trivia game, with explanations: ${qs.slice(0, 2).map(q => q.question).join(' ')}`,
+    description:`Dial In #${no} answers (${when}): all seven, with explanations. Question 1: ${qs[0].question}`,
     h1:`Dial In #${no} answers`,
     lede:`The answers to DIAL IN daily puzzle #${no}, played on ${esc(when)}. Tap a question to reveal its answer. Today’s puzzle is #${todayNo}: its answers appear here after midnight UK time.`,
     ld:[qaLD(qs, `DIAL IN #${no} answers`)],
