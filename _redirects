@@ -2,6 +2,8 @@
 /Dial-In/*  /  301
 /dial-in/*  /  301
 /play       /  302
+/dial-in-answers   /past-puzzles  301
+/dial-in-answers/  /past-puzzles  301
 /l/:code    /?league=:code  302
 /c/:token   /?c=:token  302
 /b/:code    /?room=:code  302
