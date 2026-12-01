@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -145,10 +145,12 @@
    "unit": "sheets",
    "range": null,
    "source": "Paper trade convention",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-01",
+   "status": "published",
+   "firstPublished": "2026-12-01",
+   "publishedDates": [
+    "2026-12-01"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -11386,10 +11388,12 @@
    "unit": "days",
    "range": null,
    "source": "NASA",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-01",
+   "status": "published",
+   "firstPublished": "2026-12-01",
+   "publishedDates": [
+    "2026-12-01"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -14674,10 +14678,12 @@
    "unit": "year",
    "range": null,
    "source": "Snap Inc.",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-01",
+   "status": "published",
+   "firstPublished": "2026-12-01",
+   "publishedDates": [
+    "2026-12-01"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -22081,10 +22087,12 @@
    "unit": "grams",
    "range": null,
    "source": "Royal Mint",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-01",
+   "status": "published",
+   "firstPublished": "2026-12-01",
+   "publishedDates": [
+    "2026-12-01"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -23020,10 +23028,12 @@
    "unit": "KB",
    "range": null,
    "source": "Centre for Computing History",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-01",
+   "status": "published",
+   "firstPublished": "2026-12-01",
+   "publishedDates": [
+    "2026-12-01"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -23451,10 +23461,12 @@
    "unit": "year",
    "range": null,
    "source": "London Eye",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-01",
+   "status": "published",
+   "firstPublished": "2026-12-01",
+   "publishedDates": [
+    "2026-12-01"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -26963,10 +26975,12 @@
    "unit": "hurdles",
    "range": null,
    "source": "World Athletics",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-01",
+   "status": "published",
+   "firstPublished": "2026-12-01",
+   "publishedDates": [
+    "2026-12-01"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -27376,9 +27390,11 @@
    "category": "History",
    "truth": false,
    "source": "Royal Museums Greenwich",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-01",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-01"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -27706,9 +27722,11 @@
    "category": "History",
    "truth": false,
    "source": "Smithsonian",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-01",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-01"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29040,9 +29058,11 @@
    "category": "Geography",
    "truth": false,
    "source": "Scottish Government",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-01",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-01"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29170,9 +29190,11 @@
    "category": "Nature",
    "truth": true,
    "source": "WWF",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-01",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-01"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29424,9 +29446,11 @@
    "category": "Sport",
    "truth": false,
    "source": "R&A Rules of Golf",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-01",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-01"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29730,9 +29754,11 @@
    "category": "Sport",
    "truth": false,
    "source": "FIFA",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-01",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-01"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30474,9 +30500,11 @@
    "category": "Film",
    "truth": true,
    "source": "Pixar",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-01",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-01"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -33302,11 +33330,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 117,
+  "dailyDaysAhead": 116,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 48,
+  "factCheckDaysAhead": 47,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
