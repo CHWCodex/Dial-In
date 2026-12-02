@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -267,10 +267,12 @@
    "unit": "sides",
    "range": null,
    "source": "Royal Mint",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-02",
+   "status": "published",
+   "firstPublished": "2026-12-02",
+   "publishedDates": [
+    "2026-12-02"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -11767,10 +11769,12 @@
    "unit": "year",
    "range": null,
    "source": "Rubik’s Brand",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-02",
+   "status": "published",
+   "firstPublished": "2026-12-02",
+   "publishedDates": [
+    "2026-12-02"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -15545,10 +15549,12 @@
     4.25
    ],
    "source": "NASA",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-02",
+   "status": "published",
+   "firstPublished": "2026-12-02",
+   "publishedDates": [
+    "2026-12-02"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -17040,10 +17046,12 @@
    "unit": "year",
    "range": null,
    "source": "Standard history",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-02",
+   "status": "published",
+   "firstPublished": "2026-12-02",
+   "publishedDates": [
+    "2026-12-02"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -19313,10 +19321,12 @@
    "unit": "valves",
    "range": null,
    "source": "Standard instrument spec",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-02",
+   "status": "published",
+   "firstPublished": "2026-12-02",
+   "publishedDates": [
+    "2026-12-02"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -20537,10 +20547,12 @@
    "unit": "letters",
    "range": null,
    "source": "Channel 4",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-02",
+   "status": "published",
+   "firstPublished": "2026-12-02",
+   "publishedDates": [
+    "2026-12-02"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -23803,10 +23815,12 @@
    "unit": "actors",
    "range": null,
    "source": "Eon Productions",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-02",
+   "status": "published",
+   "firstPublished": "2026-12-02",
+   "publishedDates": [
+    "2026-12-02"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -27594,9 +27608,11 @@
    "category": "History",
    "truth": true,
    "source": "Standard history",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-02",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-02"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28192,9 +28208,11 @@
    "category": "Everyday",
    "truth": false,
    "source": "Standard measures",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-02",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-02"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28454,9 +28472,11 @@
    "category": "Body",
    "truth": true,
    "source": "NHS",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-02",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-02"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29666,9 +29686,11 @@
    "category": "Sport",
    "truth": false,
    "source": "Standard sport history",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-02",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-02"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29784,9 +29806,11 @@
    "category": "Sport",
    "truth": true,
    "source": "Team GB",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-02",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-02"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30590,9 +30614,11 @@
    "category": "TV",
    "truth": false,
    "source": "BBC",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-02",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-02"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31228,9 +31254,11 @@
    "category": "Politics",
    "truth": false,
    "source": "US National Archives",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-02",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-02"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -33330,11 +33358,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 116,
+  "dailyDaysAhead": 115,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 47,
+  "factCheckDaysAhead": 46,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
