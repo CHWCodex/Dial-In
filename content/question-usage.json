@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -8991,10 +8991,12 @@
    "unit": "members",
    "range": null,
    "source": "HYBE",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-03",
+   "status": "published",
+   "firstPublished": "2026-12-03",
+   "publishedDates": [
+    "2026-12-03"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -9879,10 +9881,12 @@
    "unit": "titles",
    "range": null,
    "source": "WTA",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-03",
+   "status": "published",
+   "firstPublished": "2026-12-03",
+   "publishedDates": [
+    "2026-12-03"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -10623,10 +10627,12 @@
    "unit": "rooms",
    "range": null,
    "source": "The White House Historical Association",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-03",
+   "status": "published",
+   "firstPublished": "2026-12-03",
+   "publishedDates": [
+    "2026-12-03"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -11851,10 +11857,12 @@
    "unit": "year",
    "range": null,
    "source": "Nintendo",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-03",
+   "status": "published",
+   "firstPublished": "2026-12-03",
+   "publishedDates": [
+    "2026-12-03"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -14784,10 +14792,12 @@
    "unit": "year",
    "range": null,
    "source": "Google",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-03",
+   "status": "published",
+   "firstPublished": "2026-12-03",
+   "publishedDates": [
+    "2026-12-03"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -18793,10 +18803,12 @@
    "unit": "titles",
    "range": null,
    "source": "World Snooker Tour",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-03",
+   "status": "published",
+   "firstPublished": "2026-12-03",
+   "publishedDates": [
+    "2026-12-03"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -24379,10 +24391,12 @@
    "unit": "countries",
    "range": null,
    "source": "United Nations",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-03",
+   "status": "published",
+   "firstPublished": "2026-12-03",
+   "publishedDates": [
+    "2026-12-03"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -27244,9 +27258,11 @@
    "category": "History",
    "truth": false,
    "source": "Imperial War Museums",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-03",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-03"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -27480,9 +27496,11 @@
    "category": "History",
    "truth": false,
    "source": "Nelson Mandela Foundation",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-03",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-03"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -27980,9 +27998,11 @@
    "category": "Body",
    "truth": true,
    "source": "NHS",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-03",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-03"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28284,9 +28304,11 @@
    "category": "Science",
    "truth": true,
    "source": "Standard maths",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-03",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-03"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28858,9 +28880,11 @@
    "category": "Geography",
    "truth": true,
    "source": "British Antarctic Survey",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-03",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-03"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29514,9 +29538,11 @@
    "category": "Sport",
    "truth": false,
    "source": "Wimbledon",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-03",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-03"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29852,9 +29878,11 @@
    "category": "Sport",
    "truth": true,
    "source": "IFAB",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-03",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-03"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -33358,11 +33386,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 115,
+  "dailyDaysAhead": 114,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 46,
+  "factCheckDaysAhead": 45,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
