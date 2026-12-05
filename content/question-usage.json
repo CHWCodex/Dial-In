@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -3440,10 +3440,12 @@
    "unit": "year",
    "range": null,
    "source": "European Central Bank",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-05",
+   "status": "published",
+   "firstPublished": "2026-12-05",
+   "publishedDates": [
+    "2026-12-05"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -4016,10 +4018,12 @@
    "unit": "year",
    "range": null,
    "source": "IAEA",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-05",
+   "status": "published",
+   "firstPublished": "2026-12-05",
+   "publishedDates": [
+    "2026-12-05"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -5975,10 +5979,12 @@
    "unit": "symphonies",
    "range": null,
    "source": "Standard music history",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-05",
+   "status": "published",
+   "firstPublished": "2026-12-05",
+   "publishedDates": [
+    "2026-12-05"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -11384,10 +11390,12 @@
    "unit": "days",
    "range": null,
    "source": "NASA",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-05",
+   "status": "published",
+   "firstPublished": "2026-12-05",
+   "publishedDates": [
+    "2026-12-05"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -20453,10 +20461,12 @@
    "unit": "seasons",
    "range": null,
    "source": "Netflix",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-05",
+   "status": "published",
+   "firstPublished": "2026-12-05",
+   "publishedDates": [
+    "2026-12-05"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -25051,10 +25061,12 @@
    "unit": "goals",
    "range": null,
    "source": "The FA",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-05",
+   "status": "published",
+   "firstPublished": "2026-12-05",
+   "publishedDates": [
+    "2026-12-05"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -25111,10 +25123,12 @@
    "unit": "laps",
    "range": null,
    "source": "IndyCar",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-05",
+   "status": "published",
+   "firstPublished": "2026-12-05",
+   "publishedDates": [
+    "2026-12-05"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -27186,9 +27200,11 @@
    "category": "History",
    "truth": false,
    "source": "Museum of London",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-05",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-05"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -27214,9 +27230,11 @@
    "category": "History",
    "truth": true,
    "source": "Standard history",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-05",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-05"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28574,9 +28592,11 @@
    "category": "Space",
    "truth": true,
    "source": "NASA",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-05",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-05"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28632,9 +28652,11 @@
    "category": "Nature",
    "truth": false,
    "source": "Natural History Museum",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-05",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-05"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28722,9 +28744,11 @@
    "category": "Geography",
    "truth": true,
    "source": "Britannica",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-05",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-05"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29182,9 +29206,11 @@
    "category": "Nature",
    "truth": true,
    "source": "Smithsonian",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-05",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-05"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29752,9 +29778,11 @@
    "category": "Sport",
    "truth": true,
    "source": "Standard sport history",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-05",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-05"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -33414,11 +33442,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 113,
+  "dailyDaysAhead": 112,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 44,
+  "factCheckDaysAhead": 43,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
