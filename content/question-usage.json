@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -3898,10 +3898,12 @@
    "unit": "year",
    "range": null,
    "source": "Standard history",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-06",
+   "status": "published",
+   "firstPublished": "2026-12-06",
+   "publishedDates": [
+    "2026-12-06"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -4908,10 +4910,12 @@
    "unit": "players",
    "range": null,
    "source": "World Aquatics",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-06",
+   "status": "published",
+   "firstPublished": "2026-12-06",
+   "publishedDates": [
+    "2026-12-06"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -12081,10 +12085,12 @@
    "unit": "faces",
    "range": null,
    "source": "Hasbro",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-06",
+   "status": "published",
+   "firstPublished": "2026-12-06",
+   "publishedDates": [
+    "2026-12-06"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -13088,10 +13094,12 @@
    "unit": "year",
    "range": null,
    "source": "Allwyn / Camelot",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-06",
+   "status": "published",
+   "firstPublished": "2026-12-06",
+   "publishedDates": [
+    "2026-12-06"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -13274,10 +13282,12 @@
    "unit": "votes",
    "range": null,
    "source": "US National Archives",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-06",
+   "status": "published",
+   "firstPublished": "2026-12-06",
+   "publishedDates": [
+    "2026-12-06"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -16439,10 +16449,12 @@
     7000
    ],
    "source": "Commonly cited figure",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-06",
+   "status": "published",
+   "firstPublished": "2026-12-06",
+   "publishedDates": [
+    "2026-12-06"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -16694,10 +16706,12 @@
     52
    ],
    "source": "Royal Parks / Greater London Authority",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-06",
+   "status": "published",
+   "firstPublished": "2026-12-06",
+   "publishedDates": [
+    "2026-12-06"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -27602,9 +27616,11 @@
    "category": "History",
    "truth": true,
    "source": "JFK Presidential Library",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-06",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-06"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -27820,9 +27836,11 @@
    "category": "History",
    "truth": false,
    "source": "V&A",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-06",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-06"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -27906,9 +27924,11 @@
    "category": "Science",
    "truth": true,
    "source": "Standard physics",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-06",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-06"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29690,9 +29710,11 @@
    "category": "Sport",
    "truth": true,
    "source": "NFL",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-06",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-06"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29916,9 +29938,11 @@
    "category": "Sport",
    "truth": false,
    "source": "NBA",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-06",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-06"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30590,9 +30614,11 @@
    "category": "Film",
    "truth": false,
    "source": "Standard film history",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-06",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-06"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30926,9 +30952,11 @@
    "category": "Food",
    "truth": false,
    "source": "Kew Gardens",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-06",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-06"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -33442,11 +33470,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 112,
+  "dailyDaysAhead": 111,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 43,
+  "factCheckDaysAhead": 42,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
