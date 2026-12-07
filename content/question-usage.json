@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -125,10 +125,12 @@
    "unit": "sides",
    "range": null,
    "source": "Highway Code",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-07",
+   "status": "published",
+   "firstPublished": "2026-12-07",
+   "publishedDates": [
+    "2026-12-07"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -1952,10 +1954,12 @@
    "unit": "teeth",
    "range": null,
    "source": "Standard veterinary references",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-07",
+   "status": "published",
+   "firstPublished": "2026-12-07",
+   "publishedDates": [
+    "2026-12-07"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -4748,10 +4752,12 @@
    "unit": "spaces",
    "range": null,
    "source": "Standard game format",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-07",
+   "status": "published",
+   "firstPublished": "2026-12-07",
+   "publishedDates": [
+    "2026-12-07"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -12744,10 +12750,12 @@
    "unit": "primes",
    "range": null,
    "source": "Standard maths",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-07",
+   "status": "published",
+   "firstPublished": "2026-12-07",
+   "publishedDates": [
+    "2026-12-07"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -16820,10 +16828,12 @@
    "unit": "metres",
    "range": null,
    "source": "Golden Gate Bridge District",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-07",
+   "status": "published",
+   "firstPublished": "2026-12-07",
+   "publishedDates": [
+    "2026-12-07"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -21055,10 +21065,12 @@
    "unit": "year",
    "range": null,
    "source": "National Railway Museum",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-07",
+   "status": "published",
+   "firstPublished": "2026-12-07",
+   "publishedDates": [
+    "2026-12-07"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -23585,10 +23597,12 @@
    "unit": "year",
    "range": null,
    "source": "Empire State Building",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-07",
+   "status": "published",
+   "firstPublished": "2026-12-07",
+   "publishedDates": [
+    "2026-12-07"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -27186,9 +27200,11 @@
    "category": "History",
    "truth": false,
    "source": "Nobel Prize",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-07",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-07"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -27602,9 +27618,11 @@
    "category": "History",
    "truth": false,
    "source": "White House",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-07",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-07"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28100,9 +28118,11 @@
    "category": "Science",
    "truth": true,
    "source": "Standard physics",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-07",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-07"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28142,9 +28162,11 @@
    "category": "Science",
    "truth": true,
    "source": "IUPAC",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-07",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-07"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30938,9 +30960,11 @@
    "category": "Food",
    "truth": true,
    "source": "Kew Gardens",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-07",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-07"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31142,9 +31166,11 @@
    "category": "Money",
    "truth": false,
    "source": "Royal Mint",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-07",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-07"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31292,9 +31318,11 @@
    "category": "Landmarks",
    "truth": false,
    "source": "Tower Bridge",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-07",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-07"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -33470,11 +33498,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 111,
+  "dailyDaysAhead": 110,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 42,
+  "factCheckDaysAhead": 41,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
