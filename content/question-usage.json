@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -5969,10 +5969,12 @@
    "unit": "suspects",
    "range": null,
    "source": "Hasbro",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-08",
+   "status": "published",
+   "firstPublished": "2026-12-08",
+   "publishedDates": [
+    "2026-12-08"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -6999,10 +7001,12 @@
     56.7
    ],
    "source": "World Meteorological Organization",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-08",
+   "status": "published",
+   "firstPublished": "2026-12-08",
+   "publishedDates": [
+    "2026-12-08"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -9201,10 +9205,12 @@
    "unit": "year",
    "range": null,
    "source": "Standard music history",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-08",
+   "status": "published",
+   "firstPublished": "2026-12-08",
+   "publishedDates": [
+    "2026-12-08"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -13436,10 +13442,12 @@
    "unit": "prime ministers",
    "range": null,
    "source": "Royal Household",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-08",
+   "status": "published",
+   "firstPublished": "2026-12-08",
+   "publishedDates": [
+    "2026-12-08"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -18705,10 +18713,12 @@
    "unit": "year",
    "range": null,
    "source": "International Olympic Committee",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-08",
+   "status": "published",
+   "firstPublished": "2026-12-08",
+   "publishedDates": [
+    "2026-12-08"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -21772,10 +21782,12 @@
     3.75
    ],
    "source": "British Airways",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-08",
+   "status": "published",
+   "firstPublished": "2026-12-08",
+   "publishedDates": [
+    "2026-12-08"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -22121,10 +22133,12 @@
    "unit": "teeth",
    "range": null,
    "source": "NHS",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-08",
+   "status": "published",
+   "firstPublished": "2026-12-08",
+   "publishedDates": [
+    "2026-12-08"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -27380,9 +27394,11 @@
    "category": "History",
    "truth": true,
    "source": "US National Archives",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-08",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-08"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -27840,9 +27856,11 @@
    "category": "History",
    "truth": true,
    "source": "National Archives",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-08",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-08"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28044,9 +28062,11 @@
    "category": "Body",
    "truth": false,
    "source": "NHS",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-08",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-08"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28250,9 +28270,11 @@
    "category": "Space",
    "truth": true,
    "source": "IAU",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-08",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-08"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28906,9 +28928,11 @@
    "category": "Geography",
    "truth": false,
    "source": "United Nations",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-08",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-08"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29838,9 +29862,11 @@
    "category": "Sport",
    "truth": false,
    "source": "Olympics.com",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-08",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-08"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30172,9 +30198,11 @@
    "category": "Music",
    "truth": true,
    "source": "Official Charts",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-08",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-08"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -33498,11 +33526,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 110,
+  "dailyDaysAhead": 109,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 41,
+  "factCheckDaysAhead": 40,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
