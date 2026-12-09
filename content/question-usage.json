@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -943,10 +943,12 @@
    "unit": "moons",
    "range": null,
    "source": "NASA",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-09",
+   "status": "published",
+   "firstPublished": "2026-12-09",
+   "publishedDates": [
+    "2026-12-09"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -4106,10 +4108,12 @@
    "unit": "year",
    "range": null,
    "source": "Royal Mail / Postal Museum",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-09",
+   "status": "published",
+   "firstPublished": "2026-12-09",
+   "publishedDates": [
+    "2026-12-09"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -7360,10 +7364,12 @@
    "unit": "humps",
    "range": null,
    "source": "Standard zoology references",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-09",
+   "status": "published",
+   "firstPublished": "2026-12-09",
+   "publishedDates": [
+    "2026-12-09"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -9933,10 +9939,12 @@
    "unit": "majors",
    "range": null,
    "source": "PGA Tour",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-09",
+   "status": "published",
+   "firstPublished": "2026-12-09",
+   "publishedDates": [
+    "2026-12-09"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -21436,10 +21444,12 @@
    "unit": "pounds",
    "range": null,
    "source": "Oxford English Dictionary",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-09",
+   "status": "published",
+   "firstPublished": "2026-12-09",
+   "publishedDates": [
+    "2026-12-09"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -22753,10 +22763,12 @@
     116
    ],
    "source": "AHDB",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-09",
+   "status": "published",
+   "firstPublished": "2026-12-09",
+   "publishedDates": [
+    "2026-12-09"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -25730,10 +25742,12 @@
    "unit": "year",
    "range": null,
    "source": "FIFA",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-09",
+   "status": "published",
+   "firstPublished": "2026-12-09",
+   "publishedDates": [
+    "2026-12-09"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -27798,9 +27812,11 @@
    "category": "History",
    "truth": false,
    "source": "European Central Bank",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-09",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-09"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -27946,9 +27962,11 @@
    "category": "History",
    "truth": true,
    "source": "UK Parliament",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-09",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-09"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28344,9 +28362,11 @@
    "category": "Everyday",
    "truth": true,
    "source": "Standard measures",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-09",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-09"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28672,9 +28692,11 @@
    "category": "Science",
    "truth": true,
    "source": "Natural History Museum",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-09",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-09"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28748,9 +28770,11 @@
    "category": "Nature",
    "truth": false,
    "source": "British Antarctic Survey",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-09",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-09"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28824,9 +28848,11 @@
    "category": "Geography",
    "truth": false,
    "source": "Britannica",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-09",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-09"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30214,9 +30240,11 @@
    "category": "Music",
    "truth": false,
    "source": "Beethoven-Haus Bonn",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-09",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-09"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -33526,11 +33554,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 109,
+  "dailyDaysAhead": 108,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 40,
+  "factCheckDaysAhead": 39,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
