@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -9199,10 +9199,12 @@
    "unit": "year",
    "range": null,
    "source": "Standard music history",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-11",
+   "status": "published",
+   "firstPublished": "2026-12-11",
+   "publishedDates": [
+    "2026-12-11"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -12960,10 +12962,12 @@
    "unit": "million",
    "range": null,
    "source": "Bitcoin protocol",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-11",
+   "status": "published",
+   "firstPublished": "2026-12-11",
+   "publishedDates": [
+    "2026-12-11"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -13022,10 +13026,12 @@
    "unit": "",
    "range": null,
    "source": "BT / Ofcom",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-11",
+   "status": "published",
+   "firstPublished": "2026-12-11",
+   "publishedDates": [
+    "2026-12-11"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -13880,10 +13886,12 @@
    "unit": "",
    "range": null,
    "source": "IUPAC",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-11",
+   "status": "published",
+   "firstPublished": "2026-12-11",
+   "publishedDates": [
+    "2026-12-11"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -21952,10 +21960,12 @@
    "unit": "days",
    "range": null,
    "source": "Guinness World Records",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-11",
+   "status": "published",
+   "firstPublished": "2026-12-11",
+   "publishedDates": [
+    "2026-12-11"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -22714,10 +22724,12 @@
    "unit": "days",
    "range": null,
    "source": "NHS",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-11",
+   "status": "published",
+   "firstPublished": "2026-12-11",
+   "publishedDates": [
+    "2026-12-11"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -25296,10 +25308,12 @@
    "unit": "year",
    "range": null,
    "source": "World Snooker Tour",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-11",
+   "status": "published",
+   "firstPublished": "2026-12-11",
+   "publishedDates": [
+    "2026-12-11"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -27856,9 +27870,11 @@
    "category": "History",
    "truth": false,
    "source": "Standard history",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-11",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-11"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28292,9 +28308,11 @@
    "category": "Space",
    "truth": false,
    "source": "NASA",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-11",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-11"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28486,9 +28504,11 @@
    "category": "Science",
    "truth": false,
    "source": "Standard maths",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-11",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-11"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29610,9 +29630,11 @@
    "category": "Sport",
    "truth": false,
    "source": "MCC Laws of Cricket",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-11",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-11"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29776,9 +29798,11 @@
    "category": "Sport",
    "truth": true,
    "source": "WTA",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-11",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-11"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31506,9 +31530,11 @@
    "category": "Politics",
    "truth": true,
    "source": "US Supreme Court",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-11",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-11"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31584,9 +31610,11 @@
    "category": "Everyday",
    "truth": false,
    "source": "Standard measures",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-11",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-11"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -33582,11 +33610,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 107,
+  "dailyDaysAhead": 106,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 38,
+  "factCheckDaysAhead": 37,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
