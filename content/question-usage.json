@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -169,10 +169,12 @@
    "unit": "items",
    "range": null,
    "source": "Tradition",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-12",
+   "status": "published",
+   "firstPublished": "2026-12-12",
+   "publishedDates": [
+    "2026-12-12"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -1171,10 +1173,12 @@
    "unit": "year",
    "range": null,
    "source": "Microsoft",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-12",
+   "status": "published",
+   "firstPublished": "2026-12-12",
+   "publishedDates": [
+    "2026-12-12"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -7946,10 +7950,12 @@
    "unit": "hot dogs",
    "range": null,
    "source": "Major League Eating",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-12",
+   "status": "published",
+   "firstPublished": "2026-12-12",
+   "publishedDates": [
+    "2026-12-12"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -10319,10 +10325,12 @@
    "unit": "metres",
    "range": null,
    "source": "Swiss Federal Office of Topography",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-12",
+   "status": "published",
+   "firstPublished": "2026-12-12",
+   "publishedDates": [
+    "2026-12-12"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -12549,10 +12557,12 @@
    "unit": "degrees",
    "range": null,
    "source": "Standard maths",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-12",
+   "status": "published",
+   "firstPublished": "2026-12-12",
+   "publishedDates": [
+    "2026-12-12"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -23851,10 +23861,12 @@
    "unit": "metres",
    "range": null,
    "source": "World Rowing",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-12",
+   "status": "published",
+   "firstPublished": "2026-12-12",
+   "publishedDates": [
+    "2026-12-12"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -24033,10 +24045,12 @@
    "unit": "year",
    "range": null,
    "source": "BBC",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-12",
+   "status": "published",
+   "firstPublished": "2026-12-12",
+   "publishedDates": [
+    "2026-12-12"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -27346,9 +27360,11 @@
    "category": "History",
    "truth": false,
    "source": "Royal Collection",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-12",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-12"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28204,9 +28220,11 @@
    "category": "Science",
    "truth": false,
    "source": "Standard physics",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-12",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-12"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28278,9 +28296,11 @@
    "category": "Space",
    "truth": false,
    "source": "NASA",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-12",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-12"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28700,9 +28720,11 @@
    "category": "Science",
    "truth": true,
    "source": "Standard maths",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-12",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-12"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29616,9 +29638,11 @@
    "category": "Sport",
    "truth": true,
    "source": "World Athletics",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-12",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-12"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31290,9 +31314,11 @@
    "category": "Money",
    "truth": true,
    "source": "Royal Mint",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-12",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-12"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31748,9 +31774,11 @@
    "category": "Aviation",
    "truth": true,
    "source": "British Airways",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-12",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-12"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -33610,11 +33638,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 106,
+  "dailyDaysAhead": 105,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 37,
+  "factCheckDaysAhead": 36,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
