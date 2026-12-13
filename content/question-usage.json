@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -5339,10 +5339,12 @@
    "unit": "medals",
    "range": null,
    "source": "International Olympic Committee",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-13",
+   "status": "published",
+   "firstPublished": "2026-12-13",
+   "publishedDates": [
+    "2026-12-13"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -10708,10 +10710,12 @@
     14
    ],
    "source": "UK Parliament",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-13",
+   "status": "published",
+   "firstPublished": "2026-12-13",
+   "publishedDates": [
+    "2026-12-13"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -11875,10 +11879,12 @@
    "unit": "year",
    "range": null,
    "source": "Bandai",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-13",
+   "status": "published",
+   "firstPublished": "2026-12-13",
+   "publishedDates": [
+    "2026-12-13"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -12001,10 +12007,12 @@
    "unit": "year",
    "range": null,
    "source": "Epic Games",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-13",
+   "status": "published",
+   "firstPublished": "2026-12-13",
+   "publishedDates": [
+    "2026-12-13"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -19343,10 +19351,12 @@
    "unit": "wins",
    "range": null,
    "source": "European Broadcasting Union",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-13",
+   "status": "published",
+   "firstPublished": "2026-12-13",
+   "publishedDates": [
+    "2026-12-13"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -22493,10 +22503,12 @@
     79
    ],
    "source": "Royal Society of Chemistry",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-13",
+   "status": "published",
+   "firstPublished": "2026-12-13",
+   "publishedDates": [
+    "2026-12-13"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -25664,10 +25676,12 @@
    "unit": "cm",
    "range": null,
    "source": "World Darts Federation",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-13",
+   "status": "published",
+   "firstPublished": "2026-12-13",
+   "publishedDates": [
+    "2026-12-13"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -27408,9 +27422,11 @@
    "category": "History",
    "truth": true,
    "source": "NASA",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-13",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-13"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29838,9 +29854,11 @@
    "category": "Sport",
    "truth": false,
    "source": "England Netball",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-13",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-13"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30190,9 +30208,11 @@
    "category": "Sport",
    "truth": false,
    "source": "World Athletics",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-13",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-13"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30656,9 +30676,11 @@
    "category": "Music",
    "truth": true,
    "source": "Standard music history",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-13",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-13"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30726,9 +30748,11 @@
    "category": "Books",
    "truth": false,
    "source": "British Library",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-13",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-13"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30754,9 +30778,11 @@
    "category": "Film",
    "truth": false,
    "source": "Academy Awards",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-13",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-13"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31482,9 +31508,11 @@
    "category": "Landmarks",
    "truth": true,
    "source": "English Heritage",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-13",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-13"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -33638,11 +33666,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 105,
+  "dailyDaysAhead": 104,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 36,
+  "factCheckDaysAhead": 35,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
