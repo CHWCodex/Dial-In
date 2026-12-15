@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -4956,10 +4956,12 @@
    "unit": "players",
    "range": null,
    "source": "AFL",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-15",
+   "status": "published",
+   "firstPublished": "2026-12-15",
+   "publishedDates": [
+    "2026-12-15"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -6402,10 +6404,12 @@
    "unit": "",
    "range": null,
    "source": "Film title",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-15",
+   "status": "published",
+   "firstPublished": "2026-12-15",
+   "publishedDates": [
+    "2026-12-15"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -8613,10 +8617,12 @@
    "unit": "films",
    "range": null,
    "source": "DreamWorks",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-15",
+   "status": "published",
+   "firstPublished": "2026-12-15",
+   "publishedDates": [
+    "2026-12-15"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -13890,10 +13896,12 @@
    "unit": "",
    "range": null,
    "source": "IUPAC",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-15",
+   "status": "published",
+   "firstPublished": "2026-12-15",
+   "publishedDates": [
+    "2026-12-15"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -18559,10 +18567,12 @@
    "unit": "year",
    "range": null,
    "source": "London Marathon Events",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-15",
+   "status": "published",
+   "firstPublished": "2026-12-15",
+   "publishedDates": [
+    "2026-12-15"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -23410,10 +23420,12 @@
    "unit": "year",
    "range": null,
    "source": "National Archives",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-15",
+   "status": "published",
+   "firstPublished": "2026-12-15",
+   "publishedDates": [
+    "2026-12-15"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -27075,10 +27087,12 @@
    "unit": "monarchs",
    "range": null,
    "source": "Royal Collection",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-15",
+   "status": "published",
+   "firstPublished": "2026-12-15",
+   "publishedDates": [
+    "2026-12-15"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -27984,9 +27998,11 @@
    "category": "History",
    "truth": true,
    "source": "Standard history",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-15",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-15"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -27998,9 +28014,11 @@
    "category": "History",
    "truth": false,
    "source": "Historic Royal Palaces",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-15",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-15"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28396,9 +28414,11 @@
    "category": "Space",
    "truth": false,
    "source": "NASA",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-15",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-15"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29238,9 +29258,11 @@
    "category": "Nature",
    "truth": false,
    "source": "University research",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-15",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-15"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29492,9 +29514,11 @@
    "category": "Nature",
    "truth": true,
    "source": "Australian Museum",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-15",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-15"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29608,9 +29632,11 @@
    "category": "Sport",
    "truth": true,
    "source": "World Darts Federation",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-15",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-15"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31294,9 +31320,11 @@
    "category": "Tech",
    "truth": true,
    "source": "Vodafone",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-15",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-15"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -33694,11 +33722,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 103,
+  "dailyDaysAhead": 102,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 34,
+  "factCheckDaysAhead": 33,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
