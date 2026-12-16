@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -443,10 +443,12 @@
    "unit": "",
    "range": null,
    "source": "Hasbro (Monopoly rules)",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-16",
+   "status": "published",
+   "firstPublished": "2026-12-16",
+   "publishedDates": [
+    "2026-12-16"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -6632,10 +6634,12 @@
    "unit": "year",
    "range": null,
    "source": "Eon Productions",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-16",
+   "status": "published",
+   "firstPublished": "2026-12-16",
+   "publishedDates": [
+    "2026-12-16"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -8122,10 +8126,12 @@
    "unit": "year",
    "range": null,
    "source": "Lucasfilm",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-16",
+   "status": "published",
+   "firstPublished": "2026-12-16",
+   "publishedDates": [
+    "2026-12-16"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -9029,10 +9035,12 @@
    "unit": "Ghostbusters",
    "range": null,
    "source": "Columbia Pictures",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-16",
+   "status": "published",
+   "firstPublished": "2026-12-16",
+   "publishedDates": [
+    "2026-12-16"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -10533,10 +10541,12 @@
    "unit": "floors",
    "range": null,
    "source": "Emaar",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-16",
+   "status": "published",
+   "firstPublished": "2026-12-16",
+   "publishedDates": [
+    "2026-12-16"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -13014,10 +13024,12 @@
    "unit": "years old",
    "range": null,
    "source": "GOV.UK",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-16",
+   "status": "published",
+   "firstPublished": "2026-12-16",
+   "publishedDates": [
+    "2026-12-16"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -18072,10 +18084,12 @@
    "unit": "players",
    "range": null,
    "source": "MCC Laws of Cricket",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-16",
+   "status": "published",
+   "firstPublished": "2026-12-16",
+   "publishedDates": [
+    "2026-12-16"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -27560,9 +27574,11 @@
    "category": "History",
    "truth": false,
    "source": "English Heritage",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-16",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-16"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -27588,9 +27604,11 @@
    "category": "History",
    "truth": true,
    "source": "UK Parliament",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-16",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-16"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29244,9 +29262,11 @@
    "category": "Nature",
    "truth": false,
    "source": "WWF",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-16",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-16"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29690,9 +29710,11 @@
    "category": "Sport",
    "truth": false,
    "source": "World Aquatics",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-16",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-16"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30402,9 +30424,11 @@
    "category": "Music",
    "truth": true,
    "source": "Standard music",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-16",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-16"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30608,9 +30632,11 @@
    "category": "Music",
    "truth": false,
    "source": "HYBE",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-16",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-16"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31350,9 +31376,11 @@
    "category": "Tech",
    "truth": false,
    "source": "Standard computing",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-16",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-16"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -33722,11 +33750,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 102,
+  "dailyDaysAhead": 101,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 33,
+  "factCheckDaysAhead": 32,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
