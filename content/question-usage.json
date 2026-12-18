@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -191,10 +191,12 @@
    "unit": "years",
    "range": null,
    "source": "Traditional anniversary list",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-18",
+   "status": "published",
+   "firstPublished": "2026-12-18",
+   "publishedDates": [
+    "2026-12-18"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -4860,10 +4862,12 @@
    "unit": "players",
    "range": null,
    "source": "International Hockey Federation",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-18",
+   "status": "published",
+   "firstPublished": "2026-12-18",
+   "publishedDates": [
+    "2026-12-18"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -7533,10 +7537,12 @@
     512
    ],
    "source": "Science (Nielsen et al., 2016)",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-18",
+   "status": "published",
+   "firstPublished": "2026-12-18",
+   "publishedDates": [
+    "2026-12-18"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -9713,10 +9719,12 @@
    "unit": "feet",
    "range": null,
    "source": "NBA",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-18",
+   "status": "published",
+   "firstPublished": "2026-12-18",
+   "publishedDates": [
+    "2026-12-18"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -13638,10 +13646,12 @@
    "unit": "bones",
    "range": null,
    "source": "Standard anatomy references",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-18",
+   "status": "published",
+   "firstPublished": "2026-12-18",
+   "publishedDates": [
+    "2026-12-18"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -20521,10 +20531,12 @@
    "unit": "year",
    "range": null,
    "source": "Channel 4",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-18",
+   "status": "published",
+   "firstPublished": "2026-12-18",
+   "publishedDates": [
+    "2026-12-18"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -24997,10 +25009,12 @@
    "unit": "year",
    "range": null,
    "source": "Panama Canal Authority",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-18",
+   "status": "published",
+   "firstPublished": "2026-12-18",
+   "publishedDates": [
+    "2026-12-18"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -27652,9 +27666,11 @@
    "category": "History",
    "truth": true,
    "source": "UK Parliament",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-18",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-18"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28604,9 +28620,11 @@
    "category": "Science",
    "truth": true,
    "source": "Standard maths",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-18",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-18"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29602,9 +29620,11 @@
    "category": "Geography",
    "truth": false,
    "source": "Australian Government",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-18",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-18"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30262,9 +30282,11 @@
    "category": "Sport",
    "truth": true,
    "source": "Wimbledon",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-18",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-18"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30372,9 +30394,11 @@
    "category": "Sport",
    "truth": true,
    "source": "IFAB",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-18",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-18"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30824,9 +30848,11 @@
    "category": "Books",
    "truth": false,
    "source": "Folger Shakespeare Library",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-18",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-18"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31314,9 +31340,11 @@
    "category": "Tech",
    "truth": true,
    "source": "Apple",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-18",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-18"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -33778,11 +33806,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 100,
+  "dailyDaysAhead": 99,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 31,
+  "factCheckDaysAhead": 30,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
