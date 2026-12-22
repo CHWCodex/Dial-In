@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -5467,10 +5467,12 @@
    "unit": "titles",
    "range": null,
    "source": "UEFA",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-22",
+   "status": "published",
+   "firstPublished": "2026-12-22",
+   "publishedDates": [
+    "2026-12-22"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": "'as of 2026' replaced with 'by the end of 2025' so a 2026 final can't change the answer",
    "verification": {
@@ -6197,10 +6199,12 @@
    "unit": "semitones",
    "range": null,
    "source": "Music theory",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-22",
+   "status": "published",
+   "firstPublished": "2026-12-22",
+   "publishedDates": [
+    "2026-12-22"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -13795,10 +13799,12 @@
     9
    ],
    "source": "NHS",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-22",
+   "status": "published",
+   "firstPublished": "2026-12-22",
+   "publishedDates": [
+    "2026-12-22"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -15446,10 +15452,12 @@
    "unit": "",
    "range": null,
    "source": "Standard maths",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-22",
+   "status": "published",
+   "firstPublished": "2026-12-22",
+   "publishedDates": [
+    "2026-12-22"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -21059,10 +21067,12 @@
    "unit": "languages",
    "range": null,
    "source": "European Union",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-22",
+   "status": "published",
+   "firstPublished": "2026-12-22",
+   "publishedDates": [
+    "2026-12-22"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -24503,10 +24513,12 @@
    "unit": "year",
    "range": null,
    "source": "Historic Royal Palaces",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-22",
+   "status": "published",
+   "firstPublished": "2026-12-22",
+   "publishedDates": [
+    "2026-12-22"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -24787,10 +24799,12 @@
    "unit": "year",
    "range": null,
    "source": "Standard history",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-22",
+   "status": "published",
+   "firstPublished": "2026-12-22",
+   "publishedDates": [
+    "2026-12-22"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -29096,9 +29110,11 @@
    "category": "Geography",
    "truth": false,
    "source": "Britannica",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-22",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-22"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29530,9 +29546,11 @@
    "category": "Geography",
    "truth": true,
    "source": "Britannica",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-22",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-22"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29606,9 +29624,11 @@
    "category": "Nature",
    "truth": true,
    "source": "Australian Museum",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-22",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-22"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30664,9 +30684,11 @@
    "category": "Music",
    "truth": false,
    "source": "Standard music history",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-22",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-22"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30710,9 +30732,11 @@
    "category": "Music",
    "truth": false,
    "source": "Glastonbury Festival",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-22",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-22"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30908,9 +30932,11 @@
    "category": "Books",
    "truth": false,
    "source": "Bloomsbury",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-22",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-22"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -32012,9 +32038,11 @@
    "category": "Records",
    "truth": false,
    "source": "Guinness World Records",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-22",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-22"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -33890,11 +33918,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 96,
+  "dailyDaysAhead": 95,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 27,
+  "factCheckDaysAhead": 26,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
