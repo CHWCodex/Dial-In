@@ -365,7 +365,7 @@ main.playing{padding-block:10px calc(12px + env(safe-area-inset-bottom,0px))}
 .pts{font:var(--fw-d) var(--fs-pts) var(--font-num);color:var(--tct);font-variant-numeric:tabular-nums}
 .anim .verdict,.anim .pts,.anim .ballline{visibility:hidden}
 .anim.stamped .ballline{visibility:visible;animation:var(--k-pop) .35s var(--e-pop) .15s both}
-.ballline{margin:10px 0 0;text-align:center;font-weight:800;font-size:15px;color:var(--tct, var(--gold))}
+.ballline{margin:10px 0 0;text-align:center;font-weight:800;font-size:15px;color:var(--tct, var(--gold));text-wrap:balance}
 .ballline.none{font-weight:600;font-size:13px;color:var(--text-2)}
 .bl-dots{letter-spacing:3px;margin-right:4px}
 .ballbank{display:flex;align-items:center;gap:6px;padding:6px 12px;background:var(--inset);border-radius:var(--r-sm);font-size:13px;font-weight:700;color:var(--text-2)}
@@ -382,7 +382,7 @@ main.playing{padding-block:10px calc(12px + env(safe-area-inset-bottom,0px))}
 .ah-val{display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:0 8px;margin:2px 0 4px;max-width:100%}
 .ah-num{font:400 clamp(40px,12.5vw,58px)/1.05 var(--font-logo);color:var(--gold);letter-spacing:.01em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;text-shadow:0 3px 0 #0a0520}
 .ah-unit{font:var(--fw-d) clamp(16px,4.6vw,20px)/1.2 var(--font-display);color:var(--text)}
-.ah-you{font-size:15px;color:var(--text-2)} .ah-you b{color:var(--text);font-variant-numeric:tabular-nums}
+.ah-you{font-size:15px;color:var(--text-2);text-wrap:balance} .ah-you b{color:var(--text);font-variant-numeric:tabular-nums;display:inline-block}
 .anim .ans-hero{visibility:hidden}
 .anim.stamped .ans-hero{visibility:visible;animation:var(--k-pop) .4s var(--e-pop)}
 .battle-ans{margin:0 0 10px}
@@ -432,7 +432,7 @@ canvas.pinball{animation:pinNeon 4.5s linear infinite}
 .pin-left{color:var(--gold);letter-spacing:1px;font-size:12px;text-align:center;flex:1;overflow:hidden;white-space:nowrap}
 canvas.pinball{display:block;width:100%;max-width:min(100%,calc(62vh * 400 / 620));aspect-ratio:400/620;margin:0 auto;border-radius:22px;background:#0a0520;touch-action:none;cursor:pointer;box-shadow:0 0 0 3px #0a0520,0 0 24px rgba(255,61,127,.25)}
 .pinwrap{gap:10px}
-.pin-sum{margin:2px 0 4px;color:var(--text-2);font-weight:700}
+.pin-sum{margin:2px 0 4px;color:var(--text-2);font-weight:700;text-wrap:balance}
 .pin-sum b{color:var(--gold);font:var(--fw-d) 1.25em var(--font-num)}
 .pin-sum.pop{animation:var(--k-tile) .5s var(--e-pop) both .3s}
 .pb{display:block;text-align:center;margin-top:10px;font:var(--fw-d) var(--fs-label) var(--font-display);color:var(--special);animation:blink 1s steps(2) 4;text-transform:var(--tt)}
@@ -486,7 +486,8 @@ canvas.pinball{display:block;width:100%;max-width:min(100%,calc(62vh * 400 / 620
 .upsell{text-align:center;border:2px solid var(--gold);background:linear-gradient(180deg,rgba(255,210,63,.14),rgba(255,210,63,0) 70%),var(--surface)}
 .upsell .up-big{font:400 clamp(22px,7vw,30px)/1.1 var(--font-logo);color:var(--gold);margin:4px 0}
 .upsell ul{list-style:none;padding:0;margin:8px 0;font-weight:700}
-.upsell li{margin:3px 0}
+.upsell li{margin:3px 0;text-wrap:balance}
+.upsell .btnrow .btn{white-space:nowrap}
 .nudge-streak{border:2px solid #ff9a3d}
 .lb li.gap{display:block;background:none;padding:0 10px;text-align:center;color:var(--text-2);letter-spacing:4px}
 .empty{text-align:center;padding:22px 8px;color:var(--text-2)}
@@ -717,7 +718,13 @@ main.shake-hard{animation:bigQuake .5s var(--e-pop)}
 
 /* ---------- 17. Responsive + motion preferences ---------- */
 @media (min-width:600px){ main{padding-block-start:24px} .statgrid{grid-template-columns:repeat(3,1fr)} }
-@media (max-height:640px){ .qtext{font-size:16px} .pip{height:40px} .key{min-height:44px} .screen .val{min-height:46px;padding:8px 10px} .qcard{padding:10px 12px} .pad{gap:6px} }
+/* Short phone viewports (iPhone SE/8, Safari with its toolbars showing): tighten the question screen step by step
+   so "Lock it in" fits without scrolling. The [data-theme] selectors match the arcade rules they override. */
+@media (max-height:760px){ .play{gap:6px} [data-theme="dial"] .pad{gap:8px 10px;padding:4px 4px 8px} [data-theme="dial"] .screen{padding:5px} [data-theme="dial"] .screen .val{min-height:54px;padding:8px 12px} .ballbank{padding:4px 12px} }
+@media (max-height:700px){ main.playing{padding-top:8px} .pip{height:40px} .key{min-height:44px} [data-theme="dial"] .screen .val{min-height:48px;padding:6px 12px} .qcard{padding:10px 12px 12px} .qmeta{margin-bottom:6px} .qfoot{margin-top:6px} [data-theme="dial"] .chip{padding:4px 9px} }
+@media (max-height:640px){ .qtext{font-size:16px} [data-theme="dial"] .screen .val{min-height:46px;padding:6px 10px} .qcard{padding:8px 12px 10px} [data-theme="dial"] .pad{gap:6px 8px} }
+/* Tablets and desktop: the keypad and Next button follow the question instead of being pinned to the bottom of a tall window */
+@media (min-width:600px){ .play .pad,.play .next{margin-top:4px} }
 @media (prefers-reduced-motion:reduce){ *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important} }
 @media (prefers-contrast:more){ :root{--text-2:var(--text);--card-text-2:var(--card-text);--inset-text-2:var(--inset-text)} .px,.reveal,.rowbtn,.lb li{outline:1px solid currentColor} }
 /* ==== Design system ====
@@ -746,6 +753,7 @@ body:not(.in-game) .toast{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
 /* ---- Home: today's Daily is the one big thing ---- */
 .dcard{padding:16px 18px 20px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}
 .dc-top{align-self:stretch;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+@media (max-width:389px){.dc-top{justify-content:center}}
 .dc-kicker{font:800 12px/1.2 var(--font-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--text-2)}
 .dc-dial{display:block;margin:4px auto 0}
 .dc-needle{transform-origin:32px 41px;animation:dcNeedle 3.4s ease-in-out infinite}
@@ -762,7 +770,7 @@ body:not(.in-game) .toast{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
 .dc-pips i{width:24px;height:10px;border-radius:5px;background:var(--inset);box-shadow:inset 0 0 0 2px var(--edge)}
 .dc-pips i.t1000{background:var(--t1000)} .dc-pips i.t900{background:var(--t900)} .dc-pips i.t750{background:var(--t750)} .dc-pips i.t600{background:var(--t600)}
 .dc-pips i.t400{background:var(--t400)} .dc-pips i.t200{background:var(--t200)} .dc-pips i.t0{background:var(--t0)}
-.home .xmas-count{align-self:center}
+.home .xmas-count{display:table;margin-inline:auto}
 .home .mode{min-height:60px}
 
 /* ---- Profile: header, then sections that open on tap ---- */
@@ -4317,7 +4325,7 @@ function ansUnit(q){ const u = String(q.unit || ''); return !u || u === 'year' ?
 function answerHeroHTML(q, a){
   const u = ansUnit(q), none = !a || a.g === null || a.g === undefined;
   const you = none ? (a && a.to ? '⏱ Time ran out' : 'No answer')
-    : `You said <b>${fmtAns(q, a.g)}${esc(u)}</b>${a.s === 1000 || Math.abs(a.g - q.answer) < 1e-9 ? ' · spot on!' : ` · ${offText(q, a)} too ${a.g > q.answer ? 'high' : 'low'}`}`;
+    : `You said <b>${fmtAns(q, a.g)}${esc(u)}</b>${a.s === 1000 || Math.abs(a.g - q.answer) < 1e-9 ? '&nbsp;· spot on!' : `&nbsp;· ${offText(q, a)} too ${a.g > q.answer ? 'high' : 'low'}`}`;
   return `<div class="ans-hero"><span class="ah-label">The answer</span>
     <span class="ah-val"><b class="ah-num">${fmtAns(q, q.answer)}</b>${u ? `<span class="ah-unit">${esc(u.trim())}</span>` : ''}</span>
     <span class="ah-you">${you}</span></div>`;
