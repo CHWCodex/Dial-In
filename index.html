@@ -819,13 +819,25 @@ html[data-season="xmas"] .topbar::before{content:"";position:absolute;left:0;rig
 html[data-season="xmas"] .mode.m-daily{box-shadow:var(--sh-card),inset 0 0 0 2px rgba(232,52,78,.6)}
 html[data-season="xmas"] .mode.m-fact{box-shadow:var(--sh-card),inset 0 0 0 2px rgba(47,191,113,.6)}
 @media (prefers-reduced-motion:reduce){.snow,.snow.on{display:none}}
+/* Loading card: the same size and place as today's home card, painted with the first bytes of the page so a slow
+   connection shows the card at once instead of an empty screen. The game replaces it on its first render. */
+.boot-skel .dc-go{pointer-events:none;filter:saturate(.35);opacity:.8}
 </style>
+<noscript><style>.boot-skel{display:none}</style></noscript>
 </head>
 <body>
 <header class="topbar">
   <div class="topbar-in">
-    <button class="iconbtn" data-act="intro" aria-label="How to play" id="ic-help"></button>
-    <button class="brand" data-act="home" aria-label="DIAL IN home"><span id="ic-brand"></span><b>Dial <span>In</span></b><span class="devchip" data-act="devopen" role="button" aria-label="Developer panel">DEV</span></button>
+    <button class="iconbtn" data-act="intro" aria-label="How to play" id="ic-help"><svg class="ico " viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.4c-.6.3-1 .8-1 1.5v.4"/><circle cx="12" cy="16.9" r="1.2" fill="currentColor" stroke="none"/></svg></button>
+    <button class="brand" data-act="home" aria-label="DIAL IN home"><span id="ic-brand"><svg class="mascot " viewBox="0 0 64 64" width="28" height="28" overflow="visible" role="img" aria-label="Knobby, the DIAL IN mascot">
+    <g stroke="#fff6e5" stroke-width="2.6" stroke-linecap="round" opacity=".9"><line x1="5.2" y1="26.3" x2="1.0" y2="24.7"/><line x1="9.4" y1="18.7" x2="7.1" y2="16.9"/><line x1="15.7" y1="12.7" x2="14.0" y2="10.3"/><line x1="23.4" y1="8.8" x2="22.6" y2="6.1"/><line x1="32.0" y1="7.5" x2="32.0" y2="3.0"/><line x1="40.6" y1="8.8" x2="41.4" y2="6.1"/><line x1="48.3" y1="12.7" x2="50.0" y2="10.3"/><line x1="54.6" y1="18.7" x2="56.9" y2="16.9"/><line x1="58.8" y1="26.3" x2="63.0" y2="24.7"/></g>
+    <circle cx="32" cy="36" r="24" fill="#ff3d7f" stroke="#0a0520" stroke-width="3"/>
+    <circle cx="32" cy="36" r="18.5" fill="#fff" opacity=".13"/>
+    <path d="M14.6 30.5A18.5 18.5 0 0 1 25 18.4" stroke="#fff" stroke-opacity=".55" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <g transform="rotate(-20 32 36)"><path d="M32 15.5V22.5" stroke="#0a0520" stroke-width="7" stroke-linecap="round"/><path d="M32 15.5V22.5" stroke="#fff6e5" stroke-width="3.4" stroke-linecap="round"/></g>
+    <ellipse cx="19.8" cy="42" rx="2.8" ry="1.7" fill="#fff" opacity=".38"/><ellipse cx="44.2" cy="42" rx="2.8" ry="1.7" fill="#fff" opacity=".38"/><ellipse cx="25" cy="35" rx="4.6" ry="5.4" fill="#fff6e5" stroke="#0a0520" stroke-width="2"/><ellipse cx="39" cy="35" rx="4.6" ry="5.4" fill="#fff6e5" stroke="#0a0520" stroke-width="2"/>
+       <circle cx="25.8" cy="35.6" r="2.4" fill="#0a0520"/><circle cx="39.8" cy="35.6" r="2.4" fill="#0a0520"/>
+       <path d="M26 43.5Q32 50.5 38 43.5Z" fill="#0a0520" stroke="#0a0520" stroke-width="1.6" stroke-linejoin="round"/><path d="M29.4 46.6Q32 48.2 34.6 46.6" stroke="#ff8fb4" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span><b>Dial <span>In</span></b><span class="devchip" data-act="devopen" role="button" aria-label="Developer panel">DEV</span></button>
     <span class="iconbtn" aria-hidden="true"></span>
   </div>
 </header>
@@ -833,6 +845,18 @@ html[data-season="xmas"] .mode.m-fact{box-shadow:var(--sh-card),inset 0 0 0 2px 
 <main id="app" tabindex="-1">
   <h1 class="sr-only">DIAL IN – Play Dial In, the free daily number quiz</h1>
   <noscript><div class="noscript">DIAL IN needs JavaScript switched on to play.</div></noscript>
+  <section class="stack home boot-skel" aria-hidden="true">
+    <div class="px dcard">
+      <div class="dc-top"><span class="dc-kicker">&nbsp;</span></div>
+      <svg class="dc-dial" viewBox="2 2 60 47" width="118" height="92" aria-hidden="true"><g fill="none" stroke-width="9"><path d="M27.88 19.39A22 22 0 0 1 36.12 19.39" stroke="#ffd23f"/><path d="M36.12 19.39A22 22 0 0 1 41.99 21.40" stroke="#7dff6a"/><path d="M22.01 21.40A22 22 0 0 1 27.88 19.39" stroke="#7dff6a"/><path d="M41.99 21.40A22 22 0 0 1 47.56 25.44" stroke="#2fe0a8"/><path d="M16.44 25.44A22 22 0 0 1 22.01 21.40" stroke="#2fe0a8"/><path d="M47.56 25.44A22 22 0 0 1 51.60 31.01" stroke="#4de1ff"/><path d="M12.40 31.01A22 22 0 0 1 16.44 25.44" stroke="#4de1ff"/><path d="M51.60 31.01A22 22 0 0 1 53.61 36.88" stroke="#a77bff"/><path d="M10.39 36.88A22 22 0 0 1 12.40 31.01" stroke="#a77bff"/><path d="M53.61 36.88A22 22 0 0 1 54.00 41.00" stroke="#ff9a3d"/><path d="M10.00 41.00A22 22 0 0 1 10.39 36.88" stroke="#ff9a3d"/></g>
+    <path d="M5.5 41A26.5 26.5 0 0 1 58.5 41" fill="none" stroke="#0a0520" stroke-width="2"/><path d="M27 6h10l-5 7z" fill="#ffd23f" stroke="#0a0520" stroke-width="2" stroke-linejoin="round"/>
+    <g class="dc-needle"><path d="M28.6 43.4L46.5 22.5L35.4 44.6Z" fill="#fff6e5" stroke="#0a0520" stroke-width="2.2" stroke-linejoin="round"/></g>
+    <circle cx="32" cy="41" r="5" fill="#ff3d7f" stroke="#0a0520" stroke-width="2.6"/></svg>
+      <p class="dc-title">Today’s DIAL IN</p>
+      <p class="dc-sub">Seven questions. Every answer is a number. Spin the dial and see how close you get.</p>
+      <span class="btn btn-mint btn-xl btn-block dc-go">Loading…</span>
+    </div>
+  </section>
 </main>
 
 <section class="about" id="about" aria-labelledby="about-h" hidden>
@@ -947,10 +971,10 @@ html[data-season="xmas"] .mode.m-fact{box-shadow:var(--sh-card),inset 0 0 0 2px 
 
 <nav class="tabbar" id="tabbar" aria-label="Main">
   <div class="tabbar-in">
-    <button class="navtab" data-act="home" data-nav="home"><span id="ic-nhome"></span><span>Home</span></button>
-    <button class="navtab" data-act="modes" data-nav="modes"><span id="ic-nplay"></span><span>Play</span></button>
-    <button class="navtab" data-act="board" data-nav="board"><span id="ic-nranks"></span><span>Ranks</span></button>
-    <button class="navtab" data-act="settings" data-nav="settings"><span id="ic-nprofile"></span><span>Profile</span></button>
+    <button class="navtab" data-act="home" data-nav="home"><span id="ic-nhome"><svg class="ico " viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h4.5v-5.5h3V20H18V9.5"/></svg></span><span>Home</span></button>
+    <button class="navtab" data-act="modes" data-nav="modes"><span id="ic-nplay"><svg class="ico " viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><rect x="3" y="7" width="18" height="11" rx="5"/><path d="M8 10.5v4M6 12.5h4M15.5 11.5h.01M17.5 13.5h.01"/></svg></span><span>Play</span></button>
+    <button class="navtab" data-act="board" data-nav="board"><span id="ic-nranks"><svg class="ico " viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3.4 4M16 6h3a3 3 0 0 1-3.4 4M12 13v4M8.5 20h7M10 17h4"/></svg></span><span>Ranks</span></button>
+    <button class="navtab" data-act="settings" data-nav="settings"><span id="ic-nprofile"><svg class="ico " viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c1.2-3.6 4-5.3 7.5-5.3s6.3 1.7 7.5 5.3"/></svg></span><span>Profile</span></button>
   </div>
 </nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -5614,6 +5638,9 @@ function rankCardHTML(){
   const r = rankFor(App.today);
   if (DEV.on) return `<p class="label">Today’s ranking</p><p class="rk-sub">Rankings are off in the developer sandbox.</p>`;
   if (!Backend.on) return `<p class="label">Today’s ranking</p><p class="rk-line">See how many players you beat</p><p class="rk-sub">Global rankings appear when the game is online.</p>`;
+  // while it loads (and we're online, so it should arrive), hold the full card's shape so the share buttons below don't jump down
+  if (!r && App.rankBusy && navigator.onLine !== false) return `<p class="label">Today’s ranking</p><p class="rk-big" aria-hidden="true">&nbsp;</p><p class="rk-line">Counting everyone’s scores…</p>
+    <p class="rk-sub" aria-hidden="true">&nbsp;</p><div class="dist" aria-hidden="true"></div><div class="dist-axis" aria-hidden="true"><span>&nbsp;</span></div>`;
   if (!r) return `<p class="label">Today’s ranking</p><p class="rk-sub">${App.rankBusy ? 'Counting everyone’s scores…' : 'Couldn’t load today’s ranking.'}</p>${App.rankBusy ? '' : '<button class="link" data-act="rank">Try again</button>'}`;
   if (r.rank === null) return `<p class="label">Today’s ranking</p><p class="rk-sub">Posting your score… <button class="link" data-act="rank">Refresh</button></p>`;
   const w = rankWords(r), max = Math.max(1, ...r.buckets), mine = Math.min(14, Math.floor(r.score / 500));
@@ -6434,7 +6461,9 @@ function render(focus = true){
   if (App.view === 'endless') expireRun();
   const views = { dev:viewDev, home:viewHome, facthome:viewFactHub, factplay:viewFactPlay, factres:viewFactRes, archive:viewArchive, arch:viewArch, archres:viewArchRes, play:viewPlay, results:viewResults, pinball:viewPinball, board:viewBoard, stats:viewStats, settings:viewSettings, endless:viewEndless, battle:viewBattle, modes:viewModes };
   const main = $('#app');
+  const swing = needleAnim(main), swingT0 = swing ? swing.startTime : null;   // the home dial's needle carries on mid-swing instead of snapping back
   main.innerHTML = (views[App.view] || viewHome)();
+  if (swingT0 != null) { const a = needleAnim(main); if (a) a.startTime = swingT0; }
   const about = $('#about'); if (about) about.hidden = App.view !== 'home';
   main.classList.toggle('playing', !!main.querySelector('.play'));
   // bottom navigation: which destination this screen belongs to, and hide it while a game is on screen
@@ -6451,6 +6480,10 @@ function render(focus = true){
   postRender();
   Season.paint();
   App.fresh = -1;
+}
+function needleAnim(root){
+  const el = root.querySelector('.dc-needle');
+  try { return el && el.getAnimations ? el.getAnimations()[0] || null : null; } catch(e){ return null; }
 }
 function postRender(){
   const T = qSeconds() * 1000;
