@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -2905,10 +2905,12 @@
    "unit": "stars",
    "range": null,
    "source": "Australian Government",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-24",
+   "status": "published",
+   "firstPublished": "2026-12-24",
+   "publishedDates": [
+    "2026-12-24"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -12708,10 +12710,12 @@
    "unit": "zeros",
    "range": null,
    "source": "Standard maths",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-24",
+   "status": "published",
+   "firstPublished": "2026-12-24",
+   "publishedDates": [
+    "2026-12-24"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -21311,10 +21315,12 @@
    "unit": "year",
    "range": null,
    "source": "Ford Motor Company",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-24",
+   "status": "published",
+   "firstPublished": "2026-12-24",
+   "publishedDates": [
+    "2026-12-24"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -22317,10 +22323,12 @@
    "unit": "days",
    "range": null,
    "source": "Oxford English Dictionary",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-24",
+   "status": "published",
+   "firstPublished": "2026-12-24",
+   "publishedDates": [
+    "2026-12-24"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -23711,10 +23719,12 @@
    "unit": "cantons",
    "range": null,
    "source": "Swiss Federal Administration",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-24",
+   "status": "published",
+   "firstPublished": "2026-12-24",
+   "publishedDates": [
+    "2026-12-24"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -24605,10 +24615,12 @@
    "unit": "year",
    "range": null,
    "source": "Standard history",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-24",
+   "status": "published",
+   "firstPublished": "2026-12-24",
+   "publishedDates": [
+    "2026-12-24"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -25422,10 +25434,12 @@
    "unit": "points",
    "range": null,
    "source": "NFL",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-24",
+   "status": "published",
+   "firstPublished": "2026-12-24",
+   "publishedDates": [
+    "2026-12-24"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -27440,9 +27454,11 @@
    "category": "History",
    "truth": true,
    "source": "Standard history",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-24",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-24"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -27928,9 +27944,11 @@
    "category": "History",
    "truth": false,
    "source": "Standard history",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-24",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-24"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28380,9 +28398,11 @@
    "category": "Nature",
    "truth": false,
    "source": "Natural History Museum",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-24",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-24"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29692,9 +29712,11 @@
    "category": "Geography",
    "truth": true,
    "source": "Britannica",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-24",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-24"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29814,9 +29836,11 @@
    "category": "Sport",
    "truth": false,
    "source": "World Rugby",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-24",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-24"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30254,9 +30278,11 @@
    "category": "Sport",
    "truth": true,
    "source": "MLB",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-24",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-24"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31366,9 +31392,11 @@
    "category": "Food",
    "truth": false,
    "source": "Standard measures",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-24",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-24"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -33946,11 +33974,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 94,
+  "dailyDaysAhead": 93,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 25,
+  "factCheckDaysAhead": 24,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
