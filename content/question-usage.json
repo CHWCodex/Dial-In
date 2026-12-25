@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -5703,10 +5703,12 @@
    "unit": "tiles",
    "range": null,
    "source": "Standard game format",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-25",
+   "status": "published",
+   "firstPublished": "2026-12-25",
+   "publishedDates": [
+    "2026-12-25"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -7578,10 +7580,12 @@
     16
    ],
    "source": "Standard veterinary references",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-25",
+   "status": "published",
+   "firstPublished": "2026-12-25",
+   "publishedDates": [
+    "2026-12-25"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -10421,10 +10425,12 @@
    "unit": "metres",
    "range": null,
    "source": "Standard geography references",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-25",
+   "status": "published",
+   "firstPublished": "2026-12-25",
+   "publishedDates": [
+    "2026-12-25"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -23264,10 +23270,12 @@
    "unit": "year",
    "range": null,
    "source": "Verisign",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-25",
+   "status": "published",
+   "firstPublished": "2026-12-25",
+   "publishedDates": [
+    "2026-12-25"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -24109,10 +24117,12 @@
    "unit": "year",
    "range": null,
    "source": "MGM",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-25",
+   "status": "published",
+   "firstPublished": "2026-12-25",
+   "publishedDates": [
+    "2026-12-25"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -24759,10 +24769,12 @@
    "unit": "colonies",
    "range": null,
    "source": "US National Archives",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-25",
+   "status": "published",
+   "firstPublished": "2026-12-25",
+   "publishedDates": [
+    "2026-12-25"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -27419,10 +27431,12 @@
    "unit": "members",
    "range": null,
    "source": "Standard music history",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-25",
+   "status": "published",
+   "firstPublished": "2026-12-25",
+   "publishedDates": [
+    "2026-12-25"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -28602,9 +28616,11 @@
    "category": "Body",
    "truth": true,
    "source": "British Heart Foundation",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-25",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-25"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -28710,9 +28726,11 @@
    "category": "Science",
    "truth": false,
    "source": "Standard maths",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-25",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-25"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29776,9 +29794,11 @@
    "category": "Geography",
    "truth": true,
    "source": "NASA",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-25",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-25"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31140,9 +31160,11 @@
    "category": "TV",
    "truth": true,
    "source": "Standard TV history",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-25",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-25"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31534,9 +31556,11 @@
    "category": "Tech",
    "truth": false,
    "source": "Meta",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-25",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-25"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31548,9 +31572,11 @@
    "category": "Tech",
    "truth": true,
    "source": "YouTube",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-25",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-25"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31704,9 +31730,11 @@
    "category": "Landmarks",
    "truth": true,
    "source": "UK Parliament",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-25",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-25"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -33974,11 +34002,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 93,
+  "dailyDaysAhead": 92,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 24,
+  "factCheckDaysAhead": 23,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
