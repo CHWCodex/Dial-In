@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -4537,10 +4537,12 @@
    "unit": "words",
    "range": null,
    "source": "ICAO / NATO",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-26",
+   "status": "published",
+   "firstPublished": "2026-12-26",
+   "publishedDates": [
+    "2026-12-26"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -10033,10 +10035,12 @@
    "unit": "points",
    "range": null,
    "source": "NHL",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-26",
+   "status": "published",
+   "firstPublished": "2026-12-26",
+   "publishedDates": [
+    "2026-12-26"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -13512,10 +13516,12 @@
    "unit": "amendments",
    "range": null,
    "source": "US National Archives",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-26",
+   "status": "published",
+   "firstPublished": "2026-12-26",
+   "publishedDates": [
+    "2026-12-26"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -13594,10 +13600,12 @@
    "unit": "year",
    "range": null,
    "source": "UK Parliament",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-26",
+   "status": "published",
+   "firstPublished": "2026-12-26",
+   "publishedDates": [
+    "2026-12-26"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -15658,10 +15666,12 @@
     3480
    ],
    "source": "NASA",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-26",
+   "status": "published",
+   "firstPublished": "2026-12-26",
+   "publishedDates": [
+    "2026-12-26"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -15706,10 +15716,12 @@
     29.53
    ],
    "source": "NASA",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-26",
+   "status": "published",
+   "firstPublished": "2026-12-26",
+   "publishedDates": [
+    "2026-12-26"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -20232,10 +20244,12 @@
    "unit": "year",
    "range": null,
    "source": "The Walt Disney Company",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-26",
+   "status": "published",
+   "firstPublished": "2026-12-26",
+   "publishedDates": [
+    "2026-12-26"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -28258,9 +28272,11 @@
    "category": "Space",
    "truth": false,
    "source": "NASA",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-26",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-26"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29498,9 +29514,11 @@
    "category": "Geography",
    "truth": true,
    "source": "Britannica",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-26",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-26"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29872,9 +29890,11 @@
    "category": "Sport",
    "truth": true,
    "source": "The FA",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-26",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-26"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30076,9 +30096,11 @@
    "category": "Sport",
    "truth": true,
    "source": "Aintree",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-26",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-26"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30678,9 +30700,11 @@
    "category": "Music",
    "truth": true,
    "source": "Eurovision",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-26",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-26"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30910,9 +30934,11 @@
    "category": "Music",
    "truth": true,
    "source": "Standard music theory",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-26",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-26"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31794,9 +31820,11 @@
    "category": "Landmarks",
    "truth": false,
    "source": "Empire State Building",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-26",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-26"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -34002,11 +34030,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 92,
+  "dailyDaysAhead": 91,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 23,
+  "factCheckDaysAhead": 22,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
