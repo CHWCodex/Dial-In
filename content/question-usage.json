@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "rules": {
   "reserve": 35,
   "relatedGapDays": [
@@ -5521,10 +5521,12 @@
    "unit": "runs",
    "range": null,
    "source": "ICC",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-29",
+   "status": "published",
+   "firstPublished": "2026-12-29",
+   "publishedDates": [
+    "2026-12-29"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -11383,10 +11385,12 @@
     115000
    ],
    "source": "Standard physiology references",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-29",
+   "status": "published",
+   "firstPublished": "2026-12-29",
+   "publishedDates": [
+    "2026-12-29"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -15872,10 +15876,12 @@
     72
    ],
    "source": "Standard zoology references",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-29",
+   "status": "published",
+   "firstPublished": "2026-12-29",
+   "publishedDates": [
+    "2026-12-29"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -17086,10 +17092,12 @@
    "unit": "year",
    "range": null,
    "source": "Basílica de la Sagrada Família",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-29",
+   "status": "published",
+   "firstPublished": "2026-12-29",
+   "publishedDates": [
+    "2026-12-29"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -18473,10 +18481,12 @@
    "unit": "medals",
    "range": null,
    "source": "International Olympic Committee",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-29",
+   "status": "published",
+   "firstPublished": "2026-12-29",
+   "publishedDates": [
+    "2026-12-29"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -20972,10 +20982,12 @@
     29
    ],
    "source": "Welsh Government",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-29",
+   "status": "published",
+   "firstPublished": "2026-12-29",
+   "publishedDates": [
+    "2026-12-29"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -26320,10 +26332,12 @@
    "unit": "year",
    "range": null,
    "source": "Official Charts",
-   "status": "scheduled",
-   "firstPublished": null,
-   "publishedDates": [],
-   "scheduledDate": "2026-12-29",
+   "status": "published",
+   "firstPublished": "2026-12-29",
+   "publishedDates": [
+    "2026-12-29"
+   ],
+   "scheduledDate": null,
    "quarantineReason": null,
    "reworded": null,
    "verification": {
@@ -28048,9 +28062,11 @@
    "category": "History",
    "truth": false,
    "source": "Mayflower 400",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-29",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-29"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29540,9 +29556,11 @@
    "category": "Geography",
    "truth": true,
    "source": "Britannica",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-29",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-29"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -29694,9 +29712,11 @@
    "category": "Nature",
    "truth": false,
    "source": "Natural History Museum",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-29",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-29"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30474,9 +30494,11 @@
    "category": "Sport",
    "truth": false,
    "source": "NFL",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-29",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-29"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -30886,9 +30908,11 @@
    "category": "Music",
    "truth": false,
    "source": "Official Charts",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-29",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-29"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31108,9 +31132,11 @@
    "category": "Books",
    "truth": false,
    "source": "Shakespeare Birthplace Trust",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-29",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-29"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -31984,9 +32010,11 @@
    "category": "Politics",
    "truth": true,
    "source": "US Senate",
-   "status": "scheduled",
-   "publishedDates": [],
-   "scheduledDate": "2026-12-29",
+   "status": "published",
+   "publishedDates": [
+    "2026-12-29"
+   ],
+   "scheduledDate": null,
    "verification": {
     "status": "editorial-review",
     "date": "2026-11-26",
@@ -34086,11 +34114,11 @@
  },
  "inventory": {
   "dailyScheduledThrough": "2027-03-27",
-  "dailyDaysAhead": 89,
+  "dailyDaysAhead": 88,
   "reserveQuestions": 35,
   "unplacedQuestions": 169,
   "factCheckScheduledThrough": "2027-01-17",
-  "factCheckDaysAhead": 20,
+  "factCheckDaysAhead": 19,
   "factCheckUnplaced": 10,
   "relaxations": []
  }
